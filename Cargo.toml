@@ -1,0 +1,27 @@
+[package]
+name = "msixpack"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+path = "src/main.rs"
+name = "msixpack"
+
+[lib]
+path = "src/lib.rs"
+name = "msixpack"
+
+[dependencies]
+anyhow = "1.0.102"
+cargo_metadata = "0.23.1"
+clap = { version = "4.6.1", features = ["derive"] }
+dirs = "6.0.0"
+glob = "0.3.3"
+quick-xml = { version = "0.40.1", features = ["serde","serialize"] }
+reqwest = { version = "0.13.3", features = ["blocking"] }
+serde = { version = "1.0.228", features = ["derive"] }
+tempfile = "3.27.0"
+toml = { version = "1.1.2", features = ["serde"] }
+tracing = "0.1.44"
+tracing-subscriber = "0.3.23"
+zip = "8.6.0"
